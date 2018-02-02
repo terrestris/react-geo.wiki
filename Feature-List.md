@@ -1,5 +1,3 @@
-## Feature List
-
 This is a list features (future) included in react-geo.
 
 Checked features are allready included (with reference to #PullRequest and **Version**).
