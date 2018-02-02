@@ -1,3 +1,3 @@
 Welcome to the react-geo wiki!
 
-* [[FeatureList|FeatureList]]
+* [[Feature List|FeatureList]]
