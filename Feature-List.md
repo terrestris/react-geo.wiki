@@ -26,7 +26,7 @@ Checked features are allready included (with reference to #PullRequest and **Ver
   - [ ] WFSSearchField (Maybe composoable with NominatimSearch)
 - Grid 
   - [x] FeatureGrid #208 
-    - [ ] Rename to AttributeGrid
+    - [x] Rename to AttributeGrid #391
   - [ ] RemoteGrid (Grid with remote data source -> url as Prop …)
 - LayerTree
   - [x] LayerTree #30 
