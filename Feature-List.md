@@ -3,7 +3,7 @@ This is a list of features (future) included in react-geo.
 Checked features are allready included (with reference to #PullRequest and **Version**).
 <br>Unchecked features are not yet included. PullRequest wellcome.
 
-### Components
+### Components (last updated for v3.1.1)
 
 - Button
   - [x] SimpleButton #1
@@ -25,8 +25,8 @@ Checked features are allready included (with reference to #PullRequest and **Ver
   - [ ] RemoteSelectField (AutoComplete with remote data source -> url as Prop …)
   - [ ] WFSSearchField (Maybe composoable with NominatimSearch)
 - Grid 
-  - [x] FeatureGrid #208 
-    - [x] Rename to AttributeGrid #391
+  - [x] PropertyGrid #208 (renamed in #391)
+  - [x] FeatureGrid #391 **v3.0.0**
   - [ ] RemoteGrid (Grid with remote data source -> url as Prop …)
 - LayerTree
   - [x] LayerTree #30 
