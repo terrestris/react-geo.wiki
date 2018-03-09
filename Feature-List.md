@@ -73,6 +73,7 @@ Checked features are allready included (with reference to #PullRequest and **Ver
 - [x] AnimateUtil #377 
 - [x] CapabilitiesUtil #267
 - [ ] DigitizingUtil (WFS-T tools for drawing/digitizing tools)
+- [x] GeometryUtil #463 **v5.3.0**
 - [x] FeatureUtil #30 
 - [x] MapUtil #12 
 - [x] ObjectUtil #9
