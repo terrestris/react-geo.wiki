@@ -11,8 +11,8 @@ Checked features are allready included (with reference to #PullRequest and **Ver
   - [x] ToggleGroup #1 
   - [x] MeasureButton #254 **v1.3.0**
   - [x] DigitzeButton #377 **v2.0.0**
-  - [x] UploadButton #377 **v5.1.0**
-  - [ ] ZoomInButton #439
+  - [x] UploadButton #439 **v5.1.0**
+  - [ ] ZoomInButton 
   - [ ] ZoomOutButton
   - [ ] ZoomToExtentButton
   - [ ] GeoLocationButton
