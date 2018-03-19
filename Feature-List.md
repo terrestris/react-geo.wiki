@@ -22,6 +22,7 @@ Checked features are allready included (with reference to #PullRequest and **Ver
   - [x] NominatimSearch #93 
   - [x] ScaleCombo #15 
   - [x] CoordinateReferenceSystemCombo #244 **v1.2.0**
+  - [ ] LayerSelectField / LayerSelectCombo
   - [ ] HoverTemplateField --> https://ant.design/components/mention/
   - [ ] RemoteSelectField (AutoComplete with remote data source -> url as Prop …)
   - [ ] WFSSearchField (Maybe composoable with NominatimSearch)
