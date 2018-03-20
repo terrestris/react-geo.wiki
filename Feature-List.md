@@ -15,7 +15,7 @@ Checked features are allready included (with reference to #PullRequest and **Ver
   - [ ] ZoomInButton 
   - [ ] ZoomOutButton
   - [ ] ZoomToExtentButton
-  - [ ] GeoLocationButton
+  - [ ] GeoLocationButton [#505](https://github.com/terrestris/react-geo/pull/505)
 - CircleMenu
   - [x] CircleMenu #218 **v1.1.0**
 - Field
