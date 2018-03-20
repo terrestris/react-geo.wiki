@@ -50,6 +50,7 @@ Checked features are allready included (with reference to #PullRequest and **Ver
 - Slider
   - [x] LayerTransparencySlider #68 
   - [x] WMS-T Slider #314 **v1.5.0**
+    - Example is missing
   - [ ] MultipleLayerSlider (FadeIn/FadeOut)
 - Toolbar
   - [x] Toolbar #10 
