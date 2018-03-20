@@ -38,7 +38,7 @@ Checked features are allready included (with reference to #PullRequest and **Ver
 - LayerPreview
   - [ ] LayerPreviewImage --> bismap
 - LoadingMask
-  - [ ] LoadingMask --> bismap
+  - ~~[ ] LoadingMask --> bismap~~
 - Map
   - [x] FloatingMapLogo #15 
   - [x] MapComponent #195 
