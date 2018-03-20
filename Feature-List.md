@@ -26,7 +26,8 @@ Checked features are allready included (with reference to #PullRequest and **Ver
   - [x] ScaleCombo #15 
   - [x] CoordinateReferenceSystemCombo #244 **v1.2.0**
   - [ ] LayerSelectField / LayerSelectCombo
-  - [ ] HoverTemplateField --> https://ant.design/components/mention/
+    - KV
+  - ~~[ ] HoverTemplateField --> https://ant.design/components/mention/~~
   - [ ] RemoteSelectField (AutoComplete with remote data source -> url as Prop …)
   - [ ] WFSSearchField (Maybe composoable with NominatimSearch)
 - Grid 
@@ -46,6 +47,7 @@ Checked features are allready included (with reference to #PullRequest and **Ver
   - [x] FloatingMapLogo #15 
   - [x] MapComponent #195 
     - [ ] Drag & Drop Support
+      - AS
   - [ ] FeatureInfoPopup
 - Panel
   - [x] Panel #30 
@@ -55,6 +57,7 @@ Checked features are allready included (with reference to #PullRequest and **Ver
   - [x] WMS-T Slider #314 **v1.5.0**
     - Example is missing
   - [ ] MultipleLayerSlider (FadeIn/FadeOut)
+    - JW
 - Toolbar
   - [x] Toolbar #10 
   - [x] HotizontalToolbar (via. Toolbar property) #10 
