@@ -6,9 +6,9 @@ Checked features are allready included (with reference to #PullRequest and **Ver
 ### Components (last updated for v5.6.2)
 
 - Button
-  - [x] SimpleButton #1
-  - [x] ToggleButton #1 
-  - [x] ToggleGroup #1 
+  - [x] SimpleButton [#1](https://github.com/terrestris/react-geo/pull/1)
+  - [x] ToggleButton [#1](https://github.com/terrestris/react-geo/pull/1)
+  - [x] ToggleGroup [#1](https://github.com/terrestris/react-geo/pull/1)
   - [x] MeasureButton [#254](https://github.com/terrestris/react-geo/pull/254) **v1.3.0**
   - [x] DigitzeButton [#377](https://github.com/terrestris/react-geo/pull/377) **v2.0.0**
   - [x] UploadButton [#439](https://github.com/terrestris/react-geo/pull/439) **v5.1.0**
