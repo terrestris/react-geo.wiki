@@ -13,8 +13,11 @@ Checked features are allready included (with reference to #PullRequest and **Ver
   - [x] DigitzeButton #377 **v2.0.0**
   - [x] UploadButton #439 **v5.1.0**
   - [ ] ZoomInButton 
+    - NB & AB
   - [ ] ZoomOutButton
+    - NB & AB
   - [ ] ZoomToExtentButton
+    - NB & AB
   - [ ] GeoLocationButton [#505](https://github.com/terrestris/react-geo/pull/505)
 - CircleMenu
   - [x] CircleMenu #218 **v1.1.0**
