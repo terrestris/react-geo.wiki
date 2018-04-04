@@ -23,7 +23,6 @@ Checked features are allready included (with reference to #PullRequest and **Ver
   - [x] ScaleCombo [#15](https://github.com/terrestris/react-geo/pull/15) 
   - [x] CoordinateReferenceSystemCombo [#244](https://github.com/terrestris/react-geo/pull/244) **v1.2.0**
   - [ ] LayerSelectField / LayerSelectCombo
-    - KV
   - ~~[ ] HoverTemplateField --> https://ant.design/components/mention/~~
   - [ ] RemoteSelectField (AutoComplete with remote data source -> url as Prop …)
   - [ ] WFSSearchField (Maybe composoable with NominatimSearch)
@@ -42,9 +41,8 @@ Checked features are allready included (with reference to #PullRequest and **Ver
   - ~~[ ] LoadingMask --> bismap~~
 - Map
   - [x] FloatingMapLogo [#15](https://github.com/terrestris/react-geo/pull/15) 
-  - [x] MapComponent [#195](https://github.com/terrestris/react-geo/pull/195) 
-    - [ ] Drag & Drop Support
-      - AS
+  - [x] MapComponent [#195](https://github.com/terrestris/react-geo/pull/195)
+    - [x] Drag & Drop Support --> see HOCs
   - [ ] FeatureInfoPopup
 - Panel
   - [x] Panel [#30](https://github.com/terrestris/react-geo/pull/30) 
@@ -54,7 +52,6 @@ Checked features are allready included (with reference to #PullRequest and **Ver
   - [x] WMS-T Slider [#314](https://github.com/terrestris/react-geo/pull/314) **v1.5.0**
     - Example is missing
   - [x] MultipleLayerSlider (FadeIn/FadeOut) [#510](https://github.com/terrestris/react-geo/pull/510) **v6.0.0**
-    - JW
 - Toolbar
   - [x] Toolbar [#10](https://github.com/terrestris/react-geo/pull/10) 
   - [x] HotizontalToolbar (via. Toolbar property) #10 
@@ -91,4 +88,5 @@ Checked features are allready included (with reference to #PullRequest and **Ver
 ### HOCs
 
 - [x] VisibleComponent [#14](https://github.com/terrestris/react-geo/pull/14) 
-- [x] MapProvider [#195](https://github.com/terrestris/react-geo/pull/195) 
+- [x] MapProvider [#195](https://github.com/terrestris/react-geo/pull/195)
+- [x] DropTargetMap [#509](https://github.com/terrestris/react-geo/pull/509) **v6.0.0**
