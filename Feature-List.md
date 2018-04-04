@@ -3,7 +3,7 @@ This is a list of features (future) included in react-geo.
 Checked features are allready included (with reference to #PullRequest and **Version**).
 <br>Unchecked features are not yet included. PullRequests welcome.
 
-### Components (last updated for v5.6.2)
+### Components (last updated for v6.0.0)
 
 - Button
   - [x] SimpleButton [#1](https://github.com/terrestris/react-geo/pull/1)
@@ -12,10 +12,10 @@ Checked features are allready included (with reference to #PullRequest and **Ver
   - [x] MeasureButton [#254](https://github.com/terrestris/react-geo/pull/254) **v1.3.0**
   - [x] DigitzeButton [#377](https://github.com/terrestris/react-geo/pull/377) **v2.0.0**
   - [x] UploadButton [#439](https://github.com/terrestris/react-geo/pull/439) **v5.1.0**
-  - [x] ZoomInButton [#507](https://github.com/terrestris/react-geo/pull/507)
-  - [X] ZoomOutButton [#508](https://github.com/terrestris/react-geo/pull/508)
-  - [X] ZoomToExtentButton [#513](https://github.com/terrestris/react-geo/pull/513)
-  - [ ] GeoLocationButton [#505](https://github.com/terrestris/react-geo/pull/505)
+  - [x] ZoomInButton [#507](https://github.com/terrestris/react-geo/pull/507) **v6.0.0**
+  - [X] ZoomOutButton [#508](https://github.com/terrestris/react-geo/pull/508) **v6.0.0**
+  - [X] ZoomToExtentButton [#513](https://github.com/terrestris/react-geo/pull/513) **v6.0.0**
+  - [x] GeoLocationButton [#505](https://github.com/terrestris/react-geo/pull/505) **v6.0.0**
 - CircleMenu
   - [x] CircleMenu #218 **v1.1.0**
 - Field
@@ -53,7 +53,7 @@ Checked features are allready included (with reference to #PullRequest and **Ver
   - [x] LayerTransparencySlider [#68](https://github.com/terrestris/react-geo/pull/68) 
   - [x] WMS-T Slider [#314](https://github.com/terrestris/react-geo/pull/314) **v1.5.0**
     - Example is missing
-  - [ ] MultipleLayerSlider (FadeIn/FadeOut)
+  - [x] MultipleLayerSlider (FadeIn/FadeOut) [#510](https://github.com/terrestris/react-geo/pull/510) **v6.0.0**
     - JW
 - Toolbar
   - [x] Toolbar [#10](https://github.com/terrestris/react-geo/pull/10) 
