@@ -3,7 +3,7 @@ This is a list of features (future) included in react-geo.
 Checked features are allready included (with reference to #PullRequest and **Version**).
 <br>Unchecked features are not yet included. PullRequests welcome.
 
-### Components (last updated for v6.0.0)
+### Components (last updated for v7.0.0)
 
 - Button
   - [x] SimpleButton [#1](https://github.com/terrestris/react-geo/pull/1)
@@ -25,7 +25,7 @@ Checked features are allready included (with reference to #PullRequest and **Ver
   - [ ] LayerSelectField / LayerSelectCombo
   - ~~[ ] HoverTemplateField --> https://ant.design/components/mention/~~
   - [ ] RemoteSelectField (AutoComplete with remote data source -> url as Prop …)
-  - [ ] WFSSearchField (Maybe composoable with NominatimSearch)
+  - [x] WFSSearchField (Maybe composoable with NominatimSearch) [#563](https://github.com/terrestris/react-geo/pull/563) **v7.0.0**
 - Grid 
   - [x] PropertyGrid [#208](https://github.com/terrestris/react-geo/pull/208) (renamed in [#391](https://github.com/terrestris/react-geo/pull/391))
   - [x] FeatureGrid [#391](https://github.com/terrestris/react-geo/pull/391) **v3.0.0**
