@@ -12,8 +12,9 @@ Checked features are allready included (with reference to #PullRequest and **Ver
   - [x] MeasureButton [#254](https://github.com/terrestris/react-geo/pull/254) **v1.3.0**
   - [x] DigitzeButton [#377](https://github.com/terrestris/react-geo/pull/377) **v2.0.0**
   - [x] UploadButton [#439](https://github.com/terrestris/react-geo/pull/439) **v5.1.0**
-  - [x] ZoomInButton [#507](https://github.com/terrestris/react-geo/pull/507) **v6.0.0**
-  - [X] ZoomOutButton [#508](https://github.com/terrestris/react-geo/pull/508) **v6.0.0**
+  - [x] ZoomButton
+    - [x] ~~ZoomInButton [#507](https://github.com/terrestris/react-geo/pull/507) **v6.0.0**~~
+    - [x] ~~ZoomOutButton [#508](https://github.com/terrestris/react-geo/pull/508) **v6.0.0**~~
   - [X] ZoomToExtentButton [#513](https://github.com/terrestris/react-geo/pull/513) **v6.0.0**
   - [x] GeoLocationButton [#505](https://github.com/terrestris/react-geo/pull/505) **v6.0.0**
 - CircleMenu
