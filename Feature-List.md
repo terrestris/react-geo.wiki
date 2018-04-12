@@ -83,6 +83,7 @@ Checked features are allready included (with reference to #PullRequest and **Ver
 - [x] StringUtill [#30](https://github.com/terrestris/react-geo/pull/30) 
 - [x] UndoUtil [#11](https://github.com/terrestris/react-geo/pull/11)
 - [x] UrlUtil [#42](https://github.com/terrestris/react-geo/pull/42) 
+- [ ] WfsUtil #567 ?
 - [x] Logger [#2](https://github.com/terrestris/react-geo/pull/2)
 
 ### HOCs
@@ -90,3 +91,4 @@ Checked features are allready included (with reference to #PullRequest and **Ver
 - [x] VisibleComponent [#14](https://github.com/terrestris/react-geo/pull/14) 
 - [x] MapProvider [#195](https://github.com/terrestris/react-geo/pull/195)
 - [x] DropTargetMap [#509](https://github.com/terrestris/react-geo/pull/509) **v6.0.0**
+- [ ] Classname #568 ?
