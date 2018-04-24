@@ -3,7 +3,7 @@ This is a list of features (future) included in react-geo.
 Checked features are already included (with reference to #PullRequest and **Version**).
 <br>Unchecked features are not yet included. PullRequests welcome.
 
-### Components (last updated for v7.0.0)
+### Components (last updated for v8.1.0)
 
 - Button
   - [x] SimpleButton [#1](https://github.com/terrestris/react-geo/pull/1)
