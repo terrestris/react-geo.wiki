@@ -96,3 +96,43 @@ someFunc() {
 }
 ```
 
+### OlCoordinate
+ol4:
+```javascript
+import OlCoordinate from 'ol/coordinate';
+
+someFunc() {
+  return OlCoordinate.createStringXY(2);
+}
+
+```
+ol5:
+```javascript
+import {createStringXY} from 'ol/coordinate';
+
+someFunc() {
+  return createStringXY(2);
+}
+```
+
+### getAttributions
+
+- `getAttributions()` now returns a function instead of an array ([code here](https://github.com/openlayers/openlayers/blob/f825a08bcf7d903a9f482b33c0d6976196443bb0/src/ol/source/Source.js#L117))
+
+- `getHTML()` not working at the moment, see https://github.com/openlayers/openlayers/commit/1d5c7469747308b6b6c2b86c2d69a5b247fba76d
+
+ol4:
+```javascript
+const layerSource = layer.getSource();
+
+layerSource.getAttributions()[0].getHTML()
+```
+ol5:
+```javascript
+const layerSource = layer.getSource();
+
+layerSource.getAttributions()()[0]
+```
+
+
+
