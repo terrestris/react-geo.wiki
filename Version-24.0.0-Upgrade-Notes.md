@@ -84,9 +84,68 @@ The `useSearch` hook from `react-util` could also be used directly in a customiz
 
 old
 ```tsx
-* selectedName -> selected
-ToggleButton
-* onToggle -> replace by onChange
+return <ToggleButton
+  onToggle={()=>{}}
+>
+  Toggle me
+</ToggleButton>
+```
+new
+```tsx
+  const [pressed, setPressed] = React.useState();
+
+  return (
+    <ToggleButton
+      pressed={pressed}
+      onChange={() => setPressed(!pressed)}
+    >
+      Toggle me
+    </ToggleButton>
+  );
+```
+old
+```tsx
+<ToggleGroup
+  allowDeselect={true}
+  selectedName="one"
+>
+  <ToggleButton
+    name="one"
+    onToggle={()=>{}}
+  />
+  <ToggleButton
+    name="two"
+    onToggle={()=>{}}
+  />
+  <ToggleButton
+    name="three"
+    onToggle={()=>{}}
+  />
+</ToggleGroup>
+```
+new
+```tsx
+const [selected, setSelected] = React.useState();
+
+return (
+  <ToggleGroup
+    selected={selected}
+    onChange={(evt, value) => {
+      setSelected(value)
+    }}
+  >
+    <ToggleButton
+      value="one"
+    />
+    <ToggleButton
+      value="two"
+    />
+    <ToggleButton
+      value="three"
+    />
+  </ToggleGroup>
+);
+```
 
 * The input of the render function of the `CoordinateInfo` component is no longer grouped by featureType, but returns an object for each feature that contains the feature, the layer and the feature type.
 
