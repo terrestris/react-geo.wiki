@@ -163,3 +163,4 @@ import { groupBy, mapValues } from 'lodash';
 />
 ```
 * The grids have now more similar props and some props of other components have been removed and added as well, these can be found via typescript typechecking.
+* See the [CHANGELOG](https://github.com/terrestris/react-geo/blob/main/CHANGELOG.md) for further details.
