@@ -162,3 +162,4 @@ import { groupBy, mapValues } from 'lodash';
   }}
 />
 ```
+* The grids have now more similar props and some props have been removed and added, these can be found via typescript typechecking.
