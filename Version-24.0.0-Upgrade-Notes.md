@@ -1,7 +1,7 @@
 # OpenLayers Version 9
 * `map.forEachLayerAtPixel` was removed, instead `map.getAllLayers().filter(l => l.getData(pixel))` can be used
-* The type of `SourceVector` was changend and accepts a geometry type instead of a feature type. So instead of `SourceVector<Feature<Geometry>>`, `SourceVector<Geometry>` can be used.
-* For further changes see Upgrade Notes of OpenLayers
+* The type of `SourceVector` was changed and accepts a geometry type instead of a feature type. So instead of `SourceVector<Feature<Geometry>>`, on can now use `SourceVector<Geometry>`.
+* For further changes see [Upgrade Notes of OpenLayers](https://github.com/openlayers/openlayers/blob/main/changelog/upgrade-notes.md)
 
 # Ant-Design Version 5
 * `iconName` and `pressedIconName` are removed from the buttons. Instead a button can now be passed directly.
@@ -40,7 +40,7 @@ import { faInfoCircle } from '@fortawesome/free-solid-svg-icons';
   }}
 >
 ```
-* To adjust the language use the locale property of the `ConfigProvider`. **!IMPORTANT!** The import from `es` instead of `lib` has to be used.
+* To adjust the language, use the locale property of the `ConfigProvider`. **!IMPORTANT!** The import from `es` instead of `lib` has to be used.
 ```tsx
 import deDE from 'antd/es/locale/de_DE';
 <ConfigProvider
@@ -49,8 +49,8 @@ import deDE from 'antd/es/locale/de_DE';
 ```
 
 # react-geo internals
-* `DigitizeButton` is removed and has to be replaced by `DrawButton`, `ModifyButton`, `CopyButton` ad `DeleteButton`. See https://terrestris.github.io/react-geo/docs/latest/#/Components/Buttons/DrawButton for an example.
-* The `WfsField` and `NominatimField` have been replaced by a generic component and a generic hook in `react-util`. It works like this now:
+* `DigitizeButton` is removed and has to be replaced by `DrawButton`, `ModifyButton`, `CopyButton` and/or `DeleteButton`. See https://terrestris.github.io/react-geo/docs/latest/#/Components/Buttons/DrawButton for an example.
+* Bothe the `WfsField` and `NominatimField` have been replaced by a generic component and a generic hook in `react-util`. It works like this now:
 ```tsx
 const wfsSearchFunction = useMemo(() => createWfsSearchFunction({
   baseUrl: 'https://ows-demo.terrestris.de/geoserver/osm/wfs',
@@ -78,9 +78,9 @@ return <SearchField
 ```
 See https://terrestris.github.io/react-geo/docs/latest/#/Components/Fields/SearchField for a nominatim example.
 The `useSearch` hook from `react-util` could also be used directly in a customized search component, see https://github.com/terrestris/react-util/releases/tag/v7.0.0.
-* `mappify`, `loadify`, `isVisibleComponent` HOCs as well as `MapProvider` class were removed. The `MapProvider` is moved to `react-util`, the rest is remvode in facor of hooks.
+* The `mappify`, `loadify`, `isVisibleComponent` HOCs as well as the `MapProvider` class were removed. The `MapProvider` moved to `react-util`, the rest was removed in favor of hooks.
 * `Panel`, `Window`, `Titlebar`, `Toolbar` and `UserChip` components are not existing anymore, as these are not geo related. Copy the code in you repo if needed.
-* The pressed state of the `ToggleButton` is controlled now. You have to always have a state outside the `ToggleButton`
+* The pressed state of the `ToggleButton` is controlled now. You always have to manage state outside the `ToggleButton`:
 
 old
 ```tsx
@@ -147,7 +147,7 @@ return (
 );
 ```
 
-* The input of the render function of the `CoordinateInfo` component is no longer grouped by featureType, but returns an object for each feature that contains the feature, the layer and the feature type.
+* The input of the render function of the `CoordinateInfo` component is no longer grouped by `featureType`, but returns an object for each feature instead. Said object contains the feature, the layer and the feature type.
 
 If you need the grouping, you can do the following:
 
