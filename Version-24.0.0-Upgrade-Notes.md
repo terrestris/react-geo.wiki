@@ -149,18 +149,25 @@ return (
 
 * The input of the render function of the `CoordinateInfo` component is no longer grouped by `featureType`, but returns an object for each feature instead. Said object contains the feature, the layer and the feature type.
 
-If you need the grouping, you can do the following:
+
+If you need any processing on the input, it is better to use the `useCoordinateInfo` hook directly. This is because you cannot use hooks, for example `useMemo`, inside the render function. The `CoordinateInfo` component is a very shallow wrapper so it is not much work.
+
+
+So if you need the grouping, you can do the following:
 
 ```tsx
 import { groupBy, mapValues } from 'lodash';
 
-<CoordinateInfo
-  resultRenderer={({ features }) => {
+const MyCoordinateInfo: React.FC = () => {
+  const { features } = useCoordinateInfo();
+  const groupedAndMapped = useMemo(() => {
     const grouped = groupBy(features, 'featureType');
-    const groupedAndMapped = mapValues(grouped, results => results.map(r => r.feature));
-    // ...
-  }}
-/>
+    return mapValues(grouped, results => results.map(r => r.feature));
+  }, [features]);
+
+  return ...
+};
 ```
+
 * The grids have now more similar props and some props of other components have been removed and added as well, these can be found via typescript typechecking.
 * See the [CHANGELOG](https://github.com/terrestris/react-geo/blob/main/CHANGELOG.md) for further details.
